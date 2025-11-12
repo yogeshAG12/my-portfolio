@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/ad8789faec.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="my-Yogesh.png" alt="image" class="logo" style="color: white;">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Web Developer</p>
+                <h1>Hi, I'm <span>Yogesh</span> <br> Aspiring Front-End Developer</h1>
+            </div>
+        </div>
+    </div>
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="yimage.jpg">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I’m a Bachelor of Computer Applications student with a solid base in Java and web development. I
+                        enjoy creating
+                        clean and responsive web apps using Java, Spring Boot, and React. I’m comfortable working with
+                        REST APIs and
+                        MySQL databases, and I focus on writing simple, maintainable code. I’m eager to join a team
+                        where I can keep
+                        learning, build real projects, and grow as a full stack developer. </p>
+
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('Education')">Education</p>
+                        <p class="tab-links" onclick="opentab('Projects')">Projects</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Java</span><br>Core concepts</li>
+                            <li><span>HTML</span><br>User friendly UI</li>
+                            <li><span>CSS</span><br>Responsive web pages</li>
+                            <li><span>JavaScript</span></li>
+                            <li><span>React.js</span></li>
+                            <li><span>MySQL</span></li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="Education">
+                        <ul>
+                            <li><span>BCA</span><br>Gomatesh Vidyapeeth<br> CGPA : 8.8</li>
+                            <li><span>XII</span><br>Kendriya Vidyalaya<br> CGPA : 7.0</li>
+                            <li><span>X</span><br>Kendriya Vidyalaya<br> CGPA : 7.2</li>
+
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="Projects">
+                        <ul>
+                            <li><span>Expense Tracker</span><br>A simple expense tracker to track your daily expenses</li>
+                            <li><span>Music Player</span><br>A simple music player where you can play songs without downloading them</li>
+                            <li><span>Mini Social App</span><br>A social app where you can post, like, comment, interact efficiently</li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!----------------------portfolio--------------->
+
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="https://static.vecteezy.com/system/resources/previews/003/602/588/non_2x/expense-tracker-app-rgb-color-icon-vector.jpg"
+                        alt="">
+                    <div class="layer">
+                        <h3>Expense Tracker</h3>
+                        <p>Technologies: HTML, CSS, JavaScript
+                            Developed a responsive web application to track income and expenses with real-time balance
+                            updates.
+                            Implemented clean UI design for enhanced user experience.</p>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="https://png.pngtree.com/png-vector/20221230/ourmid/pngtree-smartphone-with-music-player-app-vector-icon-internet-mobile-app-vector-png-image_43676462.jpg"
+                        alt="">
+                    <div class="layer">
+                        <h3>Music Player</h3>
+                        <p>Technologies: HTML, CSS, JavaScript
+                            Designed a responsive music player featuring play, pause, next, and previous controls.
+                            Developed playlist management and dynamic song switching functionalities.
+                            Added light/dark theme toggle and smooth animations to improve usability.</p>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="https://img.freepik.com/premium-vector/sending-emails-friends_773186-1367.jpg?w=2000"
+                        alt="">
+                    <div class="layer">
+                        <h3>Mini Social App</h3>
+                        <p>Technologies: Java, Spring Boot, MySQL, React
+                            Building backend logic for login, posts, comments, and likes system.
+                            Focusing on REST API development and integration with React frontend.</p>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+            </div>
+            <a href="#" class="btn">See More</a>
+        </div>
+    </div>
+
+    <!-----------------contact----------->
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p> <i class="fa-solid fa-paper-plane"></i> yg88385@gmail.com</p>
+                    <p><i class="fa-solid fa-square-phone"></i> 9538975540</p>
+                    <div class="social-icons">
+                        <a href=""><i class="fa-brands fa-facebook"></i></a>
+                        <a href=""><i class="fa-brands fa-twitter-square"></i></a>
+                        <a href=""><i class="fa-brands fa-github"></i></a>
+                        <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="Yogesh_Gawade ( Resume ).pdf" class="btn btn2">Download Resume</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="Submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p> © Copyright 2025 , Made by Yogesh</p>
+        </div>
+    </div>
+
+
+    <script>
+
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+            for (tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link")
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+
+    </script>
+    <script>
+        var sidemeu = document.getElementById("sidemenu");
+
+        function openmenu() {
+            sidemeu.style.right = "0";
+        }
+        function closemenu() {
+            sidemeu.style.right = "-200px";
+        }
+    </script>
+
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxPYA8lBLnDfneu-1ZvKYPb1qv-6piHIZ58KTFKLFgj59IKMUtWE4jnrU2jNgV0kcE/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg")
+
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(response => {
+                    msg.innerHTML = "Message sent successfully"
+                    setTimeout(function(){
+                        msg.inner.HTML = ""
+                    },5000)
+                    form.reset()
+                })
+                .catch(error => console.error('Error!', error.message))
+        })
+    </script>
+</body>
+
+</html>
